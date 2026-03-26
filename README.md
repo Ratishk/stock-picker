@@ -94,3 +94,14 @@ Set these in your shell or `.env`:
 - Live transcript coverage without premium vendors will be uneven.
 - Reddit support is implemented via public JSON fallback, not full authenticated ingestion.
 - Baseline predictions are weighted heuristics with backtest-ready interfaces; production modeling will need a larger historical dataset.
+
+## Push to GitHub
+
+Create a new empty repository (for example **`stock-picker`** or **`earnings-stock-analyzer`**) under your GitHub account, then from this project directory:
+
+```bash
+git remote add origin https://github.com/YOUR_USERNAME/YOUR_REPO_NAME.git
+git push -u origin main
+```
+
+Use SSH instead of HTTPS if you prefer: `git@github.com:YOUR_USERNAME/YOUR_REPO_NAME.git`
